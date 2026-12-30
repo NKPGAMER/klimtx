@@ -1,0 +1,22 @@
+# Build artifacts
+build/
+rust/*/target/
+*.apk
+*.aab
+
+# Signing keys & secrets
+keys/
+*.keystore
+*.jks
+local.properties
+
+# Device backups / personal datasets
+backups/
+
+# Python / OS / IDE
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.vscode/
+*.swp
